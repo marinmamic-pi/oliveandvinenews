@@ -1,7 +1,7 @@
 ---
 title: "The oyster that must be seven centimetres long"
 subtitle: "One document defines what may be sold as 'Malostonska kamenica': a bay 28 km long, a minimum size, a meat index that names months, and a name printed larger than anything else on the label."
-date: 2026-12-14T20:40:00+01:00
+date: 2026-12-14T20:38:00+01:00
 author: "Elena Novak"
 kicker: "The Bay"
 format: "Profile"
