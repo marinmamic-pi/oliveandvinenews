@@ -1,7 +1,7 @@
 ---
 title: "The cheese that carries its own serial number"
 subtitle: "Paški sir is protected by a document that says where its milk comes from, how long it must wait and why it may not be cut on the mainland. Most English-language copy about it is not in that document."
-date: 2026-12-15T09:00:00+01:00
+date: 2026-12-14T16:20:00+01:00
 author: "Elena Novak"
 kicker: "The Mill"
 format: "Profile"
