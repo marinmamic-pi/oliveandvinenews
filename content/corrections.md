@@ -28,8 +28,8 @@ We aim to answer within two working days and to publish a correction within one 
 
 ## The log
 
-*No corrections to date. This publication's first piece was published on 14 December 2026.*
+**14 December 2026 —** In "The olive Croatia bet on", the first piece we published, five sentences were corrected two minutes after it went live: a figure for the number of olive cultivars grown in Croatia that our source does not give, a "several centuries" where the cited paper supports "at least a century", a comparative about Spanish production with no source behind it, "four hundred years" for which no source exists, and a mechanism for how phenolics change in the bottle that the piece does not source. The corrections were made in the text at 05:55 UTC; the piece was published at 05:52 UTC. The full table of what was written and what it now says is in the editor's source check.
 
-When there is an entry, it will look like this:
+This correction was found by our own second source check, not by a reader. No reader has reported an error to us. We had already edited the piece before anyone told us, and our own policy says no piece is changed without a line on this page, so the line is here, late and unasked.
 
-> **14 December 2026 —** In "Title of piece", we wrote that X. It is Y. Corrected at 14:20. Reported by a reader in Split. Thanks to them.
+A format example stood at the foot of this page until today. It was a template, never a record: nothing was reported by a reader in Split, and there was no entry for 12 December. It has been removed rather than left to look like a story we could not back.
