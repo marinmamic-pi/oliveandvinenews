@@ -21,7 +21,7 @@ sources:
     url: "https://olive-oil.hr/en/farmer-koji-stoji-iza-velikog-uspona-dalmatinskog-maslinovog-ulja-na-svjetskoj-pozornici"
 ---
 
-More than 65 per cent of the olives grown in Croatia are Oblica. Croatia has about thirty native varieties, and one of them occupies two-thirds of the country's olive ground. That is not a market outcome so much as a national habit, several centuries old, and it makes Oblica the least exclusive "local variety" in Europe.
+More than 65 per cent of the olives grown in Croatia are Oblica. The literature puts the number of cultivars grown in the country at somewhere between forty and sixty, so one of them occupies two-thirds of the olive ground, and has done for at least a century. That is not a market outcome so much as a national habit — and it makes Oblica a "local variety" that is not local to any one valley.
 
 It also makes it a good test case for a question that matters to anyone buying a bottle: when a label says a variety, is that a fact about the oil or a word on paper?
 
@@ -57,7 +57,7 @@ That is the honest version of the local-variety story. Not *this tree is superio
 
 ## Why the scale matters
 
-Croatia produced about 4,600 tonnes of olive oil in the 2020/21 farming year: roughly 0.15 per cent of the world's, according to trade reporting. Spain produces that in a slow afternoon.
+Croatia produced about 4,600 tonnes of olive oil in the 2020/21 farming year: roughly 0.15 per cent of the world's, according to trade reporting. That number is a rounding error in the world market, and the rest of this piece rests on it.
 
 A country at that scale cannot compete on volume, so it competes on identity — which is precisely what a cultivar marker provides, and precisely what most blends throw away. The economic argument for monocultivar oil and the chemical argument for it turn out to be the same argument, arriving from different directions.
 
@@ -68,7 +68,7 @@ The following is judgement, not chemistry, and we will label it as such.
 - **Expect bitterness.** An oil with this phenolic load will taste green and slightly astringent on its own. That is the chemistry above, not a fault.
 - **Use it where it is the fat.** Grilled fish, white beans, boiled greens, a slice of bread. The pepper at the back of the throat is the point.
 - **Do not boil it.** Heat degrades what you paid for; add it at the end.
-- **Check the harvest date, not the shelf life.** A 2026 Oblica and a 2023 Oblica are the same variety and not the same oil. Phenolics fall with time in the bottle; buy the newer one.
+- **Check the harvest date, not the shelf life.** A 2026 Oblica and a 2023 Oblica are the same variety and are not the same oil. The date on the bottle is the difference; buy the newer one.
 
 ## What we did not do
 
@@ -76,4 +76,4 @@ We did not go to Dalmatia. We did not stand in a grove, watch a harvest, or tast
 
 What we did do is follow the numbers back to their sources and print them, including the parts that weaken the story. The *Foods* authors' confounding of region and cultivar is the most interesting thing in their abstract, and it is the reason the headline of this piece is "the olive Croatia bet on" and not "the best olive in Croatia".
 
-There is a question left over, and it needs a person rather than a paper: why this tree, for four hundred years, on this coast and not another? Somewhere between Split and Dubrovnik a grower will answer that in ninety seconds and no chromatogram will have got there first. When we find them, it goes in *Field Notes*, and this piece gets a link at the bottom.
+There is a question left over, and it needs a person rather than a paper: why this tree, for this long, on this coast and not another? Somewhere between Split and Dubrovnik a grower will answer that in ninety seconds and no chromatogram will have got there first. When we find them, it goes in *Field Notes*, and this piece gets a link at the bottom.
