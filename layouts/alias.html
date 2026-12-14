@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="{{ site.LanguageCode }}">
+<head>
+  <meta charset="utf-8">
+  <title>Moved — {{ site.Title }}</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="{{ .Permalink }}">
+  <meta http-equiv="refresh" content="3; url={{ .Permalink }}">
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main id="main" class="page">
+    <div class="wrap">
+      <p class="kicker">{{ site.Title }}</p>
+      <h1 class="piece__title">This page has moved</h1>
+      <p class="piece__stand">The publication that used to run at this address has been replaced. The piece you were looking for is not part of Olive &amp; Vine, and we do not hold an archive of the old site.</p>
+      <p class="reporting">You will be taken to the front page in a few seconds. If not, <a href="{{ .Permalink }}">go there now</a>.</p>
+    </div>
+  </main>
+</body>
+</html>
