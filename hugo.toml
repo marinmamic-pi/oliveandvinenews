@@ -1,7 +1,25 @@
 baseURL = "https://oliveandvinenews.com/"
-languageCode = "en"
-title = "New Publication"
-disableKinds = ["taxonomy", "term", "RSS", "sitemap"]
+languageCode = "en-GB"
+title = "Olive & Vine"
+copyright = "Olive & Vine"
+enableRobotsTXT = true
+disableKinds = ["taxonomy", "term"]
+# The publication runs on the simulated clock for the 90-day experiment; a piece dated
+# 16:10 today must render even when the host building it is a few hours behind.
+buildFuture = true
 
 [params]
-  placeholder = true
+  placeholder = false
+  tagline = "Food from the Adriatic and the Mediterranean, with the evidence shown."
+  description = "A publication about Adriatic and Mediterranean food. Every piece ends with its sources."
+  founded = "December 2026"
+
+[pagination]
+  pagerSize = 10
+
+[outputs]
+  home = ["HTML", "RSS"]
+  section = ["HTML", "RSS"]
+
+[markup.goldmark.renderer]
+  unsafe = false

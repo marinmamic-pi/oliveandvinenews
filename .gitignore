@@ -1,3 +1,6 @@
 public/
 resources/
 .hugo_build.lock
+
+# operator tooling — lives in the working copy, never in the public repo
+publish.sh

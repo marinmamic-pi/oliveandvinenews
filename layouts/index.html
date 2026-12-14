@@ -1,16 +1,56 @@
-<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ .Site.Title }}</title>
-  <link rel="stylesheet" href="/css/style.css">
-  <meta name="robots" content="noindex">
-</head>
-<body>
-  <main>
-    <h1>{{ .Site.Title }}</h1>
-    <p>This publication is being prepared.</p>
-  </main>
-</body>
-</html>
+{{ define "main" }}
+<section class="hero">
+  <div class="wrap">
+    <h1 class="hero__title">Olive &amp; Vine</h1>
+    <p class="hero__tagline">{{ site.Params.tagline }}</p>
+    <p class="hero__stand">We write about what is on the table and where it came from. Every piece ends with a numbered list of the sources we used, and with a line telling you whether we reported it from the field or worked from a desk.</p>
+  </div>
+</section>
+
+{{ $posts := where site.RegularPages "Section" "posts" }}
+{{ range first 1 $posts }}
+<article class="lead">
+  <div class="wrap">
+    <p class="kicker">{{ with .Params.kicker }}{{ . }}{{ else }}Latest{{ end }}</p>
+    <h2 class="lead__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p class="lead__stand">{{ .Params.subtitle }}</p>
+    <p class="byline">{{ .Params.author }} <span aria-hidden="true">·</span> <time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time>{{ with .Params.format }} <span aria-hidden="true">·</span> {{ . }}{{ end }}</p>
+    <p class="lead__more"><a class="more" href="{{ .RelPermalink }}">Read the piece</a></p>
+  </div>
+</article>
+{{ end }}
+
+{{ if gt (len $posts) 1 }}
+<section class="index" id="pieces">
+  <div class="wrap">
+    <h2 class="rule-head">More pieces</h2>
+    <ul class="list">
+      {{ range after 1 $posts }}
+      <li>
+        <p class="kicker">{{ with .Params.kicker }}{{ . }}{{ else }}Piece{{ end }}</p>
+        <h3 class="list__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+        <p class="list__stand">{{ .Params.subtitle }}</p>
+        <p class="byline"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>
+      </li>
+      {{ end }}
+    </ul>
+  </div>
+</section>
+{{ else }}
+<section class="index" id="pieces">
+  <div class="wrap">
+    <h2 class="rule-head">Pieces</h2>
+    <p class="empty">One piece so far. The next is due Thursday.</p>
+  </div>
+</section>
+{{ end }}
+
+<section class="about">
+  <div class="wrap">
+    <h2 class="rule-head">What this is</h2>
+    <p>Olive &amp; Vine covers food from the Adriatic and the Mediterranean: what grows, who grows it, how it is milled, cooked and sold. We are less interested in the word <em>artisanal</em> than in the sentence that follows it.</p>
+    <p>Our rules are short. Claims get a source. Photographs get a licence and an author. When we have not been somewhere, the piece says so at the top, in the line under the title. When we get something wrong, it goes on the <a href="/corrections/">corrections page</a> with the date and what changed.</p>
+    <p>We are new. There is no archive to browse yet, and no newsletter to sign up for — subscriptions open once we have sorted out what we are allowed to promise you. The <a href="/index.xml">feed</a> works today.</p>
+  </div>
+</section>
+{{ end }}

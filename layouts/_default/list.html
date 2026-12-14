@@ -1,0 +1,20 @@
+{{ define "main" }}
+<div class="wrap">
+  <h1 class="piece__title">{{ .Title }}</h1>
+  {{ with .Content }}<div class="prose">{{ . }}</div>{{ end }}
+  {{ $posts := where site.RegularPages "Section" "posts" }}
+  {{ with $posts }}
+  <h2 class="rule-head">Pieces</h2>
+  <ul class="list">
+    {{ range . }}
+    <li>
+      <p class="kicker">{{ with .Params.kicker }}{{ . }}{{ else }}Piece{{ end }}</p>
+      <h3 class="list__title"><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <p class="list__stand">{{ .Params.subtitle }}</p>
+      <p class="byline"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "2 January 2006" }}</time></p>
+    </li>
+    {{ end }}
+  </ul>
+  {{ end }}
+</div>
+{{ end }}

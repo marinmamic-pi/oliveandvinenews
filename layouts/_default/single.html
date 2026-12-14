@@ -1,0 +1,41 @@
+{{ define "main" }}
+<article class="piece">
+  <div class="wrap">
+    <p class="kicker">{{ with .Params.kicker }}{{ . }}{{ else }}Piece{{ end }}</p>
+    <h1 class="piece__title">{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p class="piece__stand">{{ . }}</p>{{ end }}
+    <p class="byline">
+      {{ with .Params.author }}{{ . }}{{ end }}{{ with .Date }} <span aria-hidden="true">·</span> <time datetime="{{ .Format "2006-01-02" }}">{{ .Format "2 January 2006" }}</time>{{ end }}{{ with .Params.format }} <span aria-hidden="true">·</span> {{ . }}{{ end }}
+    </p>
+    {{ with .Params.reporting }}<p class="reporting">{{ . }}</p>{{ end }}
+  </div>
+
+  {{ with .Params.image }}
+  <figure class="figure">
+    <div class="wrap">
+      <img src="{{ . }}" alt="{{ $.Params.image_alt }}" width="1024" height="768" loading="eager">
+      {{ with $.Params.image_credit }}<figcaption>{{ . }}</figcaption>{{ end }}
+    </div>
+  </figure>
+  {{ end }}
+
+  <div class="wrap prose">
+    {{ .Content }}
+  </div>
+
+  {{ with .Params.sources }}
+  <div class="wrap">
+    <section class="sources" aria-labelledby="sources-head">
+      <h2 id="sources-head" class="rule-head">Sources</h2>
+      <ol class="sources__list">
+        {{ range . }}<li>{{ .label }} <a href="{{ .url }}" rel="nofollow noopener">{{ .url }}</a></li>{{ end }}
+      </ol>
+    </section>
+  </div>
+  {{ end }}
+
+  <div class="wrap">
+    <p class="piece__foot"><a class="more" href="/">Back to the front page</a></p>
+  </div>
+</article>
+{{ end }}
