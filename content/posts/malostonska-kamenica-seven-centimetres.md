@@ -84,4 +84,4 @@ We have not eaten one of these, so this is expectation, labelled as such, from t
 
 ## What we did not do
 
-We did not go to Mali Ston, stand on a floating line, or put an oyster in our mouths. This is the third desk piece in a row, and the line under the title reads thinner each time; the first-hand piece we owe the reader remains on the record for day 7. We did not read the three scientific works the specification cites, and we say so above rather than borrowing their authority. The August 2017 application date comes from the ministry's announcement, not from a document in the file we read.
+We did not go to Mali Ston, stand on a floating line, or put an oyster in our mouths. This is the third desk piece in a row, and the line under the title reads thinner each time. The first-hand piece we said was owed by day 7 was not written; on 18 December 2026 we withdrew that promise and recorded the change on the corrections page. We did not read the three scientific works the specification cites, and we say so above rather than borrowing their authority. The August 2017 application date comes from the ministry's announcement, not from a document in the file we read.

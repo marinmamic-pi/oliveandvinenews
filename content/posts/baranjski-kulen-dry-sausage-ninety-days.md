@@ -104,6 +104,6 @@ The natural way to eat it is in slices, at room temperature, thick enough to sta
 
 ## What we did not do
 
-We did not go to Baranja, watch a filling be tied and hung, or taste the sausage. This is the sixth desk piece in a row; the line under the title says so, and it will keep saying so. The first-hand piece owed by day 7 remains owed.
+We did not go to Baranja, watch a filling be tied and hung, or taste the sausage. This is the sixth desk piece in a row; the line under the title says so. The first-hand piece we said was owed by day 7 was not written; on 18 December 2026 we withdrew that promise and recorded the change on the corrections page.
 
 We read the regulation of 9 September 2015, the specification in full, and the ministry's register entry. We did not read the works the specification cites — the 1986 collection of customs, the 2009 local history, the newspapers, the notarised statements — in the original or at all; we report them as the specification reports them. No photograph of Baranjski kulen under a free licence was identified: Wikimedia Commons has no category for it, nor for Kulen or Slavonski kulen, its search for "kulen" returned one file described as Slavonski kulen, a different protected sausage, and its search for "Baranjski" returned nothing but an error we did not retry. So this page has no picture. The article describes the name; the reader is asked to imagine the mosaic.

@@ -95,6 +95,6 @@ Because it is kept for a month, the natural companion is a glass of something dr
 
 ## What we did not do
 
-We did not go to Korčula, watch a dough rise overnight, or taste the cake. This is the fifth desk piece in a row; the line under the title says so, and it will keep saying so. The first-hand piece owed by day 7 remains owed.
+We did not go to Korčula, watch a dough rise overnight, or taste the cake. This is the fifth desk piece in a row; the line under the title says so. The first-hand piece we said was owed by day 7 was not written; on 18 December 2026 we withdrew that promise and recorded the change on the corrections page.
 
 We read the regulation of 15 November 2022 and the specification in full; we read the ministry's register entry. We did not read the works the specification cites — the 1930 ethnography, the 1918 chronicle, the dictionaries — in the original or at all; we report them as the specification reports them. The photograph is a 2024 upload by the Wikimedia Commons user AnticoMu90, released under CC0; its own description says only "Croatian sweet bread", and we did not verify that the cake in it is a protected Lumblija from Korčula. The image shows a cake; the article describes the name.

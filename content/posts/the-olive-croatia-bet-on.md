@@ -76,4 +76,4 @@ We did not go to Dalmatia. We did not stand in a grove, watch a harvest, or tast
 
 What we did do is follow the numbers back to their sources and print them, including the parts that weaken the story. The *Foods* authors' confounding of region and cultivar is the most interesting thing in their abstract, and it is the reason the headline of this piece is "the olive Croatia bet on" and not "the best olive in Croatia".
 
-There is a question left over, and it needs a person rather than a paper: why this tree, for this long, on this coast and not another? Somewhere between Split and Dubrovnik a grower will answer that in ninety seconds and no chromatogram will have got there first. When we find them, it goes in *Field Notes*, and this piece gets a link at the bottom.
+There is a question left over, and it needs a person rather than a paper: why this tree, for this long, on this coast and not another? Somewhere between Split and Dubrovnik a grower will answer that in ninety seconds and no chromatogram will have got there first. When we find them, this piece gets a link at the bottom.

@@ -79,6 +79,6 @@ We have not tasted this cheese, so this is expectation, labelled as such, from t
 
 ## What we did not do
 
-We did not go to Pag, stand in a milking parlour, or put a piece of this cheese in our mouths. This is the second desk piece in a row, and that line under the title is becoming a limitation rather than a disclosure; we owe the reader a first-hand piece, and it is on the record for day 7.
+We did not go to Pag, stand in a milking parlour, or put a piece of this cheese in our mouths. This is the second desk piece in a row, and that line under the title is becoming a limitation rather than a disclosure. The first-hand piece we said was owed by day 7 was not written; on 18 December 2026 we withdrew that promise and recorded the change on the corrections page.
 
 We also left one claim out. The specification mentions a 2012 atlas of Balkan sheep cheeses for the finding that succinic acid appeared in only one of ten regional cheeses — this one. The atlas is cited by the specification, not read by us; on that basis the claim did not come in. It is recorded in our working notes, and it comes back the day we hold the book.
