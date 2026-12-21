@@ -19,7 +19,7 @@ sources:
     url: "https://poljoprivreda.gov.hr/istaknute-teme/hrana-111/oznake-kvalitete/zoi-zozp-zts-poljoprivrednih-i-prehrambenih-proizvoda/zasticena-oznaka-izvornosti-zoi/1206"
   - label: "Ministry of Agriculture, Forestry and Fisheries. 'Paška sol dobila europsku zaštitu naziva – Hrvatska ima 22 zaštićena proizvoda', 11 April 2019."
     url: "https://poljoprivreda.gov.hr/vijesti/paska-sol-dobila-europsku-zastitu-naziva-hrvatska-ima-22-zasticena-proizvoda/1343"
-  - label: "Izvozni portal (Hina). '"Paška sol" - novi hrvatski proizvod zaštićen na europskoj razini', 12 April 2019."
+  - label: "Izvozni portal (Hina). 'Paška sol' – novi hrvatski proizvod zaštićen na europskoj razini', 12 April 2019."
     url: "https://izvoz.gov.hr/vijesti/paska-sol-novi-hrvatski-proizvod-zasticen-na-europskoj-razini/3625"
 ---
 
